@@ -1,0 +1,3 @@
+- Ik heb vandaag meer gelogd van wat er werd gedaan
+- Ik heb de login en signup pagina gemaakt, want die werkten eerst niet.
+- De planning loopt goed, ik krijg de website zeker af voor donderdag.
